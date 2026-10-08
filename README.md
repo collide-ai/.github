@@ -6,8 +6,8 @@ does not define its own.
 | File | Used for |
 |---|---|
 | `pull_request_template.md` | Pre-fills every new pull request |
-| `ISSUE_TEMPLATE/bug.md` | "Bug" — something behaves wrongly (sets issue type **Bug**) |
-| `ISSUE_TEMPLATE/change.md` | "Change" — a feature, improvement, chore or bump (sets issue type **Task**) |
+| `.github/ISSUE_TEMPLATE/bug.md` | "Bug report" — something behaves wrongly (sets issue type **Bug**) |
+| `.github/ISSUE_TEMPLATE/change.md` | "Change" — a feature, improvement, chore or bump (sets issue type **Task**) |
 
 The reasoning behind each section, and examples, live in the engineering
 handbook (`docs/engineering/pull-request-process.md` and

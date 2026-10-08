@@ -1,5 +1,5 @@
 ---
-name: Bug
+name: Bug report
 about: Something behaves wrongly — an error, a wrong answer, a silent failure
 type: Bug
 ---
