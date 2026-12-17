@@ -12,7 +12,7 @@ from what is here alone. Delete the comments; keep the headings.
 Full guidance: engineering-handbook → docs/engineering/issue-writing.md
 -->
 
-**Env:** dev / staging / prod · **Account:** · **Priority:** P1 / P2 / P3
+**Env:** dev / prod · **Account:** · **Priority:** P1 / P2 / P3
 
 <!-- Priority: P1 = customer-facing or data is wrong/lost; P2 = degraded, has a
      workaround; P3 = cosmetic or internal only. -->
